@@ -1,0 +1,8 @@
+[ 7148.092997] sbpipe: init started (capacity=4096)
+[ 7148.094671] sbpipe: loaded: major 248, minors 0..1
+[ 7148.316932] SBTEST_TC09_1789_8831
+[ 7165.089723] sbpipe: unloaded
+[ 7165.128197] sbpipe: init started (capacity=4096)
+[ 7165.129165] sbpipe: loaded: major 248, minors 0..1
+[ 7165.233979] SBTEST_TC20_1789_6960
+[ 7345.442004] sbpipe: unloaded

@@ -1,0 +1,199 @@
+[ 7039.688723] sbpipe: init started (capacity=4096)
+[ 7039.690740] sbpipe: loaded: major 248, minors 0..1
+[ 7039.813479] SBTEST_TC01_1135_30679
+[ 7039.989704] sbpipe: unloaded
+[ 7040.035002] sbpipe: init started (capacity=4096)
+[ 7040.037005] sbpipe: loaded: major 248, minors 0..1
+[ 7040.152870] SBTEST_TC02_1135_7749
+[ 7040.317369] sbpipe: unloaded
+[ 7040.360228] sbpipe: init started (capacity=4096)
+[ 7040.362172] sbpipe: loaded: major 248, minors 0..1
+[ 7040.477687] SBTEST_TC03_1135_8150
+[ 7040.647727] sbpipe: unloaded
+[ 7040.691891] sbpipe: init started (capacity=4096)
+[ 7040.693253] sbpipe: loaded: major 248, minors 0..1
+[ 7040.807215] SBTEST_TC04_1135_19663
+[ 7041.287932] sbpipe: unloaded
+[ 7041.326928] sbpipe: init started (capacity=4096)
+[ 7041.328458] sbpipe: loaded: major 248, minors 0..1
+[ 7041.447615] SBTEST_TC05_1135_19258
+[ 7041.922061] sbpipe: unloaded
+[ 7041.961289] sbpipe: init started (capacity=4096)
+[ 7041.963101] sbpipe: loaded: major 248, minors 0..1
+[ 7042.075644] SBTEST_TC06_1135_23429
+[ 7042.243497] sbpipe: unloaded
+[ 7042.284893] sbpipe: init started (capacity=4096)
+[ 7042.287202] sbpipe: loaded: major 248, minors 0..1
+[ 7042.402249] SBTEST_TC07_1135_19914
+[ 7043.189083] sbpipe: unloaded
+[ 7043.231914] sbpipe: init started (capacity=4096)
+[ 7043.233637] sbpipe: loaded: major 248, minors 0..1
+[ 7043.349566] SBTEST_TC08_1135_14518
+[ 7044.033174] sbpipe: unloaded
+[ 7044.071713] sbpipe: init started (capacity=4096)
+[ 7044.074074] sbpipe: loaded: major 248, minors 0..1
+[ 7044.191711] SBTEST_TC09_1135_17533
+[ 7054.424455] sbpipe: unloaded
+[ 7054.466680] sbpipe: init started (capacity=4096)
+[ 7054.467592] sbpipe: loaded: major 248, minors 0..1
+[ 7054.580081] SBTEST_TC10_1135_23672
+[ 7054.738061] sbpipe: unloaded
+[ 7054.774194] sbpipe: init started (capacity=4096)
+[ 7054.775528] sbpipe: loaded: major 248, minors 0..1
+[ 7054.885031] SBTEST_TC11_1135_775
+[ 7055.042078] sbpipe: unloaded
+[ 7055.078455] sbpipe: init started (capacity=4096)
+[ 7055.079428] sbpipe: loaded: major 248, minors 0..1
+[ 7055.184299] SBTEST_TC12_1135_32508
+[ 7055.658545] sbpipe: unloaded
+[ 7055.697329] sbpipe: init started (capacity=4096)
+[ 7055.698726] sbpipe: loaded: major 248, minors 0..1
+[ 7055.812010] SBTEST_TC13_1135_1355
+[ 7056.302900] sbpipe: unloaded
+[ 7056.340621] sbpipe: init started (capacity=4096)
+[ 7056.342917] sbpipe: loaded: major 248, minors 0..1
+[ 7056.459652] SBTEST_TC14_1135_3099
+[ 7056.645369] sbpipe: unloaded
+[ 7056.683506] sbpipe: init started (capacity=4096)
+[ 7056.685393] sbpipe: loaded: major 248, minors 0..1
+[ 7056.807170] SBTEST_TC15_1135_19665
+[ 7056.982794] sbpipe: unloaded
+[ 7057.025669] sbpipe: init started (capacity=4096)
+[ 7057.027445] sbpipe: loaded: major 248, minors 0..1
+[ 7057.142564] SBTEST_TC16_1135_29089
+[ 7057.521396] sbpipe: unloaded
+[ 7057.562686] sbpipe: init started (capacity=4096)
+[ 7057.564283] sbpipe: loaded: major 248, minors 0..1
+[ 7057.676415] SBTEST_TC17_1135_13841
+[ 7058.767976] sbpipe: unloaded
+[ 7058.813914] sbpipe: init started (capacity=4096)
+[ 7058.815411] sbpipe: loaded: major 248, minors 0..1
+[ 7058.933090] SBTEST_TC18_1135_12713
+[ 7059.106230] sbpipe: unloaded
+[ 7059.149029] sbpipe: init started (capacity=4096)
+[ 7059.150202] sbpipe: loaded: major 248, minors 0..1
+[ 7059.266846] SBTEST_TC19_1135_20774
+[ 7060.166471] sbpipe: unloaded
+[ 7060.225371] sbpipe: init started (capacity=4096)
+[ 7060.229079] sbpipe: loaded: major 248, minors 0..1
+[ 7060.356801] SBTEST_TC21_1135_22041
+[ 7060.534325] sbpipe: unloaded
+[ 7060.582646] sbpipe: init started (capacity=1000)
+[ 7060.584156] sbpipe: loaded: major 248, minors 0..1
+[ 7060.697713] SBTEST_TC21_1135_9863
+[ 7060.877972] sbpipe: unloaded
+[ 7060.918668] sbpipe: init started (capacity=64)
+[ 7060.920731] sbpipe: loaded: major 248, minors 0..1
+[ 7061.048203] SBTEST_TC21_1135_4069
+[ 7061.205070] sbpipe: unloaded
+[ 7061.240253] sbpipe: init started (capacity=1000)
+[ 7061.242510] sbpipe: loaded: major 248, minors 0..1
+[ 7061.345705] SBTEST_TC19_1135_17944
+[ 7061.823519] sbpipe: unloaded
+[ 7061.863006] sbpipe: init started (capacity=4096)
+[ 7061.863991] sbpipe: loaded: major 248, minors 0..1
+[ 7061.971675] SBTEST_TC20_1135_24886
+[ 7122.375844] sbpipe: unloaded
+[ 7122.415846] sbpipe: init started (capacity=4096)
+[ 7122.416864] sbpipe: loaded: major 248, minors 0..1
+[ 7122.694363] SBTEST_TM02_1135_345
+[ 7122.721662] sbpipe: unloaded
+[ 7122.758357] sbpipe: init started (capacity=4096)
+[ 7122.762360] sbpipe: loaded: major 248, minors 0..1
+[ 7122.896162] sbpipe: unloaded
+[ 7123.084933] sbpipe: init started (capacity=4096)
+[ 7123.086791] sbpipe: loaded: major 248, minors 0..1
+[ 7123.155562] sbpipe: unloaded
+[ 7123.312275] sbpipe: init started (capacity=4096)
+[ 7123.313174] sbpipe: loaded: major 248, minors 0..1
+[ 7123.383030] sbpipe: unloaded
+[ 7123.542983] sbpipe: init started (capacity=4096)
+[ 7123.545026] sbpipe: loaded: major 248, minors 0..1
+[ 7123.618713] sbpipe: unloaded
+[ 7123.774638] sbpipe: init started (capacity=4096)
+[ 7123.775968] sbpipe: loaded: major 248, minors 0..1
+[ 7123.844714] sbpipe: unloaded
+[ 7124.002126] sbpipe: init started (capacity=4096)
+[ 7124.003423] sbpipe: loaded: major 248, minors 0..1
+[ 7124.076586] sbpipe: unloaded
+[ 7124.228281] sbpipe: init started (capacity=4096)
+[ 7124.229907] sbpipe: loaded: major 248, minors 0..1
+[ 7124.302645] sbpipe: unloaded
+[ 7124.455881] sbpipe: init started (capacity=4096)
+[ 7124.457499] sbpipe: loaded: major 248, minors 0..1
+[ 7124.532658] sbpipe: unloaded
+[ 7124.692083] sbpipe: init started (capacity=4096)
+[ 7124.694007] sbpipe: loaded: major 248, minors 0..1
+[ 7124.768897] sbpipe: unloaded
+[ 7124.925301] sbpipe: init started (capacity=4096)
+[ 7124.926828] sbpipe: loaded: major 248, minors 0..1
+[ 7124.997492] sbpipe: unloaded
+[ 7125.150195] sbpipe: init started (capacity=4096)
+[ 7125.151134] sbpipe: loaded: major 248, minors 0..1
+[ 7125.222374] sbpipe: unloaded
+[ 7125.412454] sbpipe: init started (capacity=4096)
+[ 7125.414222] sbpipe: loaded: major 248, minors 0..1
+[ 7125.491137] sbpipe: unloaded
+[ 7125.649097] sbpipe: init started (capacity=4096)
+[ 7125.650830] sbpipe: loaded: major 248, minors 0..1
+[ 7125.720830] sbpipe: unloaded
+[ 7125.881807] sbpipe: init started (capacity=4096)
+[ 7125.883130] sbpipe: loaded: major 248, minors 0..1
+[ 7125.951982] sbpipe: unloaded
+[ 7126.102804] sbpipe: init started (capacity=4096)
+[ 7126.103867] sbpipe: loaded: major 248, minors 0..1
+[ 7126.171363] sbpipe: unloaded
+[ 7126.327291] sbpipe: init started (capacity=4096)
+[ 7126.328492] sbpipe: loaded: major 248, minors 0..1
+[ 7126.401208] sbpipe: unloaded
+[ 7126.555351] sbpipe: init started (capacity=4096)
+[ 7126.556522] sbpipe: loaded: major 248, minors 0..1
+[ 7126.628015] sbpipe: unloaded
+[ 7126.781482] sbpipe: init started (capacity=4096)
+[ 7126.782751] sbpipe: loaded: major 248, minors 0..1
+[ 7126.851806] sbpipe: unloaded
+[ 7127.006235] sbpipe: init started (capacity=4096)
+[ 7127.007698] sbpipe: loaded: major 248, minors 0..1
+[ 7127.077794] sbpipe: unloaded
+[ 7127.227991] sbpipe: init started (capacity=4096)
+[ 7127.229010] sbpipe: loaded: major 248, minors 0..1
+[ 7127.298468] sbpipe: unloaded
+[ 7127.456570] sbpipe: init started (capacity=4096)
+[ 7127.458583] sbpipe: loaded: major 248, minors 0..1
+[ 7127.527394] sbpipe: unloaded
+[ 7127.690303] sbpipe: init started (capacity=4096)
+[ 7127.691611] sbpipe: loaded: major 248, minors 0..1
+[ 7127.765061] sbpipe: unloaded
+[ 7127.915136] sbpipe: init started (capacity=4096)
+[ 7127.916062] sbpipe: loaded: major 248, minors 0..1
+[ 7127.986117] sbpipe: unloaded
+[ 7128.137773] sbpipe: init started (capacity=4096)
+[ 7128.139211] sbpipe: loaded: major 248, minors 0..1
+[ 7128.208724] sbpipe: unloaded
+[ 7128.360520] sbpipe: init started (capacity=4096)
+[ 7128.362411] sbpipe: loaded: major 248, minors 0..1
+[ 7128.431877] sbpipe: unloaded
+[ 7128.590403] sbpipe: init started (capacity=4096)
+[ 7128.592030] sbpipe: loaded: major 248, minors 0..1
+[ 7128.662651] sbpipe: unloaded
+[ 7128.824663] sbpipe: init started (capacity=4096)
+[ 7128.826598] sbpipe: loaded: major 248, minors 0..1
+[ 7128.897515] sbpipe: unloaded
+[ 7129.057549] sbpipe: init started (capacity=4096)
+[ 7129.059386] sbpipe: loaded: major 248, minors 0..1
+[ 7129.130982] sbpipe: unloaded
+[ 7129.290608] sbpipe: init started (capacity=4096)
+[ 7129.291664] sbpipe: loaded: major 248, minors 0..1
+[ 7129.367358] sbpipe: unloaded
+[ 7129.522064] sbpipe: init started (capacity=4096)
+[ 7129.523590] sbpipe: loaded: major 248, minors 0..1
+[ 7129.593756] sbpipe: unloaded
+[ 7129.750967] sbpipe: init started (capacity=4096)
+[ 7129.752981] sbpipe: loaded: major 248, minors 0..1
+[ 7129.820579] sbpipe: unloaded
+[ 7130.090823] sbpipe: init started (capacity=0)
+[ 7130.090899] sbpipe: capacity must be in [64, 1048576]
+[ 7130.265267] sbpipe: init started (capacity=63)
+[ 7130.265335] sbpipe: capacity must be in [64, 1048576]
+[ 7130.430375] sbpipe: init started (capacity=2000000)
+[ 7130.430526] sbpipe: capacity must be in [64, 1048576]
