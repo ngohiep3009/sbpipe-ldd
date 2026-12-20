@@ -1,0 +1,32 @@
+##### sbpipe test run 20261220_111252
+kernel : 7.0.0-44-generic
+cpus   : 12
+module : ./sbpipe_bug_nolock_write.ko  (7.0.0-44-generic SMP preempt mod_unload modversions )
+stress : 60s
+
+=== TC09 ===
+[TC09] write <=64 byte khong xen ke (4 writer x 1 reader)
+    writer 0: 14100032 records, reader saw 7862180
+    FAIL (line 543): writer 0: record count mismatch (lost/mixed)
+[TC09] FAIL
+>>> TC09: FAIL exit=1 (1=assert, 137/142=treo/timeout)
+
+=== TC20 ===
+[TC20] STRESS 4 writer + 4 reader (tu kiem chung)
+    stress: 4 writers + 4 readers, 60 s, record=48 bytes
+      t= 10s records written so far: 36145910, read bytes: 8304347568
+      t= 20s records written so far: 73303953, read bytes: 16977715152
+      t= 30s records written so far: 110596494, read bytes: 25706720448
+      t= 40s records written so far: 148232044, read bytes: 34341230784
+      t= 50s records written so far: 186414821, read bytes: 42607800480
+      t= 60s records written so far: 225542912, read bytes: 50731754976
+./run_tests.sh: line 42: 14566 Alarm clock             timeout -s KILL "$tmo" ./sbpipe_test "$id"
+>>> TC20: FAIL exit=142 (1=assert, 137/142=treo/timeout)
+
+
+TỔNG KẾT (./sbpipe_bug_nolock_write.ko, kernel 7.0.0-44-generic, 12 CPU)
+TC09       FAIL  exit=1 (1=assert, 137/142=treo/timeout)
+TC20       FAIL  exit=142 (1=assert, 137/142=treo/timeout)
+TM04       PASS  dmesg toàn bộ sạch
+PASS=1 FAIL=2
+log: logs/run_20261220_111252.log   dmesg: logs/dmesg_20261220_111252.log

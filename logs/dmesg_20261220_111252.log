@@ -1,0 +1,11 @@
+[ 6213.239574] sbpipe: init started (capacity=4096)
+[ 6213.239770] sbpipe: loaded: major 510, minors 0..1
+[ 6213.245828] SBTEST_TC09_14520_21197
+[ 6227.497442] sbpipe: unloaded
+[ 6227.531578] sbpipe: init started (capacity=4096)
+[ 6227.531861] sbpipe: loaded: major 510, minors 0..1
+[ 6227.539069] SBTEST_TC20_14520_22973
+[ 6342.759418] audit: type=1400 audit(1797740101.730:503): apparmor="DENIED" operation="sendmsg" class="file" namespace="root//lxd-juju-1fb92c-0_<var-snap-lxd-common-lxd>" profile="rsyslogd" name="/run/systemd/journal/dev-log" pid=3780 comm="systemd-journal" requested_mask="r" denied_mask="r" fsuid=1000000 ouid=1000000
+[ 6342.760035] audit: type=1400 audit(1797740101.731:504): apparmor="DENIED" operation="sendmsg" class="file" namespace="root//lxd-juju-1fb92c-0_<var-snap-lxd-common-lxd>" profile="rsyslogd" name="/run/systemd/journal/dev-log" pid=3780 comm="systemd-journal" requested_mask="r" denied_mask="r" fsuid=1000000 ouid=1000000
+[ 6342.761827] audit: type=1400 audit(1797740101.733:505): apparmor="DENIED" operation="sendmsg" class="file" namespace="root//lxd-juju-1fb92c-0_<var-snap-lxd-common-lxd>" profile="rsyslogd" name="/run/systemd/journal/dev-log" pid=3780 comm="systemd-journal" requested_mask="r" denied_mask="r" fsuid=1000000 ouid=1000000
+[ 6407.555443] sbpipe: unloaded

@@ -28,4 +28,4 @@ Dự án cuối kỳ môn Lập trình điều khiển thiết bị (LDD), hiệ
 
 ## 5. Kết quả kiểm thử tóm tắt
 - **Bản đúng (`./sbpipe.ko`, stress 60s, kernel `7.0.0-44-generic`, 12 CPU):** `PASS=28 FAIL=0`, `TM04 PASS dmesg toàn bộ sạch`, `TC20` đạt `total records=85966080 missing=0 duplicate=0 corrupted=0 phantom=0` (log: `logs/run_20261220_094331.log`, `logs/dmesg_20261220_094331.log`).
-- **Bản cố ý lỗi (`./sbpipe_bug_nolock_write.ko`, chạy kiểm chứng trên `6.18.68`, 4 CPU):** `TC09` phát hiện lỗi mất/xen kẽ record (`writer 0`: 3,627,776 records, `reader saw` 1,168,121 records).
+- **Bản cố ý lỗi (`./sbpipe_bug_nolock_write.ko`, kernel `7.0.0-44-generic`, 12 CPU):** `TC09` phát hiện lỗi mất/xen kẽ record (`writer 0`: 14,100,032 records, `reader saw` 7,862,180 records) (log: `logs/run_20261220_111252.log`, `logs/dmesg_20261220_111252.log`).
