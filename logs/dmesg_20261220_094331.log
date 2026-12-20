@@ -1,0 +1,204 @@
+[  851.531463] sbpipe: module verification failed: signature and/or required key missing - tainting kernel
+[  851.532793] sbpipe: init started (capacity=4096)
+[  851.533185] sbpipe: loaded: major 510, minors 0..1
+[  851.553070] SBTEST_TC01_9933_11614
+[  851.584480] sbpipe: unloaded
+[  851.616730] sbpipe: init started (capacity=4096)
+[  851.617110] sbpipe: loaded: major 510, minors 0..1
+[  851.624362] SBTEST_TC02_9933_3415
+[  851.653682] sbpipe: unloaded
+[  851.681495] sbpipe: init started (capacity=4096)
+[  851.681957] sbpipe: loaded: major 510, minors 0..1
+[  851.696831] SBTEST_TC03_9933_16876
+[  851.729661] sbpipe: unloaded
+[  851.760158] sbpipe: init started (capacity=4096)
+[  851.760587] sbpipe: loaded: major 510, minors 0..1
+[  851.769335] SBTEST_TC04_9933_31749
+[  852.092084] sbpipe: unloaded
+[  852.117914] sbpipe: init started (capacity=4096)
+[  852.118170] sbpipe: loaded: major 510, minors 0..1
+[  852.128242] SBTEST_TC05_9933_15010
+[  852.462232] sbpipe: unloaded
+[  852.484082] sbpipe: init started (capacity=4096)
+[  852.484358] sbpipe: loaded: major 510, minors 0..1
+[  852.493841] SBTEST_TC06_9933_24551
+[  852.523151] sbpipe: unloaded
+[  852.566703] sbpipe: init started (capacity=4096)
+[  852.566942] sbpipe: loaded: major 510, minors 0..1
+[  852.578962] SBTEST_TC07_9933_18855
+[  853.205998] sbpipe: unloaded
+[  853.229903] sbpipe: init started (capacity=4096)
+[  853.230263] sbpipe: loaded: major 510, minors 0..1
+[  853.240476] SBTEST_TC08_9933_19956
+[  853.773811] sbpipe: unloaded
+[  853.798154] sbpipe: init started (capacity=4096)
+[  853.798634] sbpipe: loaded: major 510, minors 0..1
+[  853.809301] SBTEST_TC09_9933_6078
+[  863.823149] sbpipe: unloaded
+[  863.847579] sbpipe: init started (capacity=4096)
+[  863.847721] sbpipe: loaded: major 510, minors 0..1
+[  863.852914] SBTEST_TC10_9933_24153
+[  863.864213] sbpipe: unloaded
+[  863.888089] sbpipe: init started (capacity=4096)
+[  863.888227] sbpipe: loaded: major 510, minors 0..1
+[  863.893652] SBTEST_TC11_9933_7505
+[  863.905977] sbpipe: unloaded
+[  863.929775] sbpipe: init started (capacity=4096)
+[  863.929920] sbpipe: loaded: major 510, minors 0..1
+[  863.934728] SBTEST_TC12_9933_28131
+[  864.250763] sbpipe: unloaded
+[  864.273135] sbpipe: init started (capacity=4096)
+[  864.273296] sbpipe: loaded: major 510, minors 0..1
+[  864.278873] SBTEST_TC13_9933_22989
+[  864.596765] sbpipe: unloaded
+[  864.623812] sbpipe: init started (capacity=4096)
+[  864.624112] sbpipe: loaded: major 510, minors 0..1
+[  864.631928] SBTEST_TC14_9933_31294
+[  864.649566] sbpipe: unloaded
+[  864.679284] sbpipe: init started (capacity=4096)
+[  864.679464] sbpipe: loaded: major 510, minors 0..1
+[  864.691225] SBTEST_TC15_9933_740
+[  864.712196] sbpipe: unloaded
+[  864.731192] sbpipe: init started (capacity=4096)
+[  864.731401] sbpipe: loaded: major 510, minors 0..1
+[  864.742790] SBTEST_TC16_9933_2632
+[  864.971633] sbpipe: unloaded
+[  865.006416] sbpipe: init started (capacity=4096)
+[  865.006807] sbpipe: loaded: major 510, minors 0..1
+[  865.015488] SBTEST_TC17_9933_10334
+[  865.949306] sbpipe: unloaded
+[  865.978620] sbpipe: init started (capacity=4096)
+[  865.978954] sbpipe: loaded: major 510, minors 0..1
+[  865.990810] SBTEST_TC18_9933_6555
+[  866.022951] sbpipe: unloaded
+[  866.057310] sbpipe: init started (capacity=4096)
+[  866.057566] sbpipe: loaded: major 510, minors 0..1
+[  866.066349] SBTEST_TC19_9933_3008
+[  866.572115] sbpipe: unloaded
+[  866.594221] sbpipe: init started (capacity=4096)
+[  866.594535] sbpipe: loaded: major 510, minors 0..1
+[  866.610941] SBTEST_TC21_9933_27333
+[  866.645089] sbpipe: unloaded
+[  866.687279] sbpipe: init started (capacity=1000)
+[  866.687655] sbpipe: loaded: major 510, minors 0..1
+[  866.697188] SBTEST_TC21_9933_21974
+[  866.726521] sbpipe: unloaded
+[  866.748272] sbpipe: init started (capacity=64)
+[  866.748537] sbpipe: loaded: major 510, minors 0..1
+[  866.761352] SBTEST_TC21_9933_18611
+[  866.793758] sbpipe: unloaded
+[  866.822835] sbpipe: init started (capacity=1000)
+[  866.823149] sbpipe: loaded: major 510, minors 0..1
+[  866.834488] SBTEST_TC19_9933_23840
+[  867.335490] sbpipe: unloaded
+[  867.366883] sbpipe: init started (capacity=4096)
+[  867.367279] sbpipe: loaded: major 510, minors 0..1
+[  867.377242] SBTEST_TC20_9933_8341
+[  902.424473] NOHZ tick-stop error: local softirq work is pending, handler #200!!!
+[  927.488975] sbpipe: unloaded
+[  927.513631] sbpipe: init started (capacity=4096)
+[  927.513757] sbpipe: loaded: major 510, minors 0..1
+[  927.531924] SBTEST_TM02_9933_22781
+[  927.533751] sbpipe: unloaded
+[  927.553279] sbpipe: init started (capacity=4096)
+[  927.553456] sbpipe: loaded: major 510, minors 0..1
+[  927.559917] sbpipe: unloaded
+[  927.594631] sbpipe: init started (capacity=4096)
+[  927.594769] sbpipe: loaded: major 510, minors 0..1
+[  927.598251] sbpipe: unloaded
+[  927.626988] sbpipe: init started (capacity=4096)
+[  927.627231] sbpipe: loaded: major 510, minors 0..1
+[  927.636565] sbpipe: unloaded
+[  927.676768] sbpipe: init started (capacity=4096)
+[  927.676944] sbpipe: loaded: major 510, minors 0..1
+[  927.681594] sbpipe: unloaded
+[  927.709458] sbpipe: init started (capacity=4096)
+[  927.709608] sbpipe: loaded: major 510, minors 0..1
+[  927.713381] sbpipe: unloaded
+[  927.745271] sbpipe: init started (capacity=4096)
+[  927.745507] sbpipe: loaded: major 510, minors 0..1
+[  927.749265] sbpipe: unloaded
+[  927.781016] sbpipe: init started (capacity=4096)
+[  927.781205] sbpipe: loaded: major 510, minors 0..1
+[  927.785276] sbpipe: unloaded
+[  927.818856] sbpipe: init started (capacity=4096)
+[  927.819033] sbpipe: loaded: major 510, minors 0..1
+[  927.823077] sbpipe: unloaded
+[  927.849812] sbpipe: init started (capacity=4096)
+[  927.849957] sbpipe: loaded: major 510, minors 0..1
+[  927.853757] sbpipe: unloaded
+[  927.885658] sbpipe: init started (capacity=4096)
+[  927.885899] sbpipe: loaded: major 510, minors 0..1
+[  927.890827] sbpipe: unloaded
+[  927.922862] sbpipe: init started (capacity=4096)
+[  927.923027] sbpipe: loaded: major 510, minors 0..1
+[  927.926769] sbpipe: unloaded
+[  927.954168] sbpipe: init started (capacity=4096)
+[  927.954368] sbpipe: loaded: major 510, minors 0..1
+[  927.958258] sbpipe: unloaded
+[  927.987022] sbpipe: init started (capacity=4096)
+[  927.987189] sbpipe: loaded: major 510, minors 0..1
+[  927.997896] sbpipe: unloaded
+[  928.031268] sbpipe: init started (capacity=4096)
+[  928.031469] sbpipe: loaded: major 510, minors 0..1
+[  928.035904] sbpipe: unloaded
+[  928.074508] sbpipe: init started (capacity=4096)
+[  928.074727] sbpipe: loaded: major 510, minors 0..1
+[  928.083451] sbpipe: unloaded
+[  928.117830] sbpipe: init started (capacity=4096)
+[  928.117994] sbpipe: loaded: major 510, minors 0..1
+[  928.122460] sbpipe: unloaded
+[  928.154851] sbpipe: init started (capacity=4096)
+[  928.155034] sbpipe: loaded: major 510, minors 0..1
+[  928.163778] sbpipe: unloaded
+[  928.201356] sbpipe: init started (capacity=4096)
+[  928.201561] sbpipe: loaded: major 510, minors 0..1
+[  928.206269] sbpipe: unloaded
+[  928.238014] sbpipe: init started (capacity=4096)
+[  928.238237] sbpipe: loaded: major 510, minors 0..1
+[  928.242887] sbpipe: unloaded
+[  928.274127] sbpipe: init started (capacity=4096)
+[  928.274373] sbpipe: loaded: major 510, minors 0..1
+[  928.278945] sbpipe: unloaded
+[  928.309894] sbpipe: init started (capacity=4096)
+[  928.310095] sbpipe: loaded: major 510, minors 0..1
+[  928.315000] sbpipe: unloaded
+[  928.352121] sbpipe: init started (capacity=4096)
+[  928.352333] sbpipe: loaded: major 510, minors 0..1
+[  928.358359] sbpipe: unloaded
+[  928.392232] sbpipe: init started (capacity=4096)
+[  928.392589] sbpipe: loaded: major 510, minors 0..1
+[  928.398767] sbpipe: unloaded
+[  928.439418] sbpipe: init started (capacity=4096)
+[  928.439665] sbpipe: loaded: major 510, minors 0..1
+[  928.449927] sbpipe: unloaded
+[  928.494823] sbpipe: init started (capacity=4096)
+[  928.495093] sbpipe: loaded: major 510, minors 0..1
+[  928.501448] sbpipe: unloaded
+[  928.547302] sbpipe: init started (capacity=4096)
+[  928.547598] sbpipe: loaded: major 510, minors 0..1
+[  928.554532] sbpipe: unloaded
+[  928.603216] sbpipe: init started (capacity=4096)
+[  928.603673] sbpipe: loaded: major 510, minors 0..1
+[  928.609886] sbpipe: unloaded
+[  928.655358] sbpipe: init started (capacity=4096)
+[  928.655691] sbpipe: loaded: major 510, minors 0..1
+[  928.662509] sbpipe: unloaded
+[  928.713786] sbpipe: init started (capacity=4096)
+[  928.714142] sbpipe: loaded: major 510, minors 0..1
+[  928.721138] sbpipe: unloaded
+[  928.767755] sbpipe: init started (capacity=4096)
+[  928.768110] sbpipe: loaded: major 510, minors 0..1
+[  928.780662] sbpipe: unloaded
+[  928.838413] sbpipe: init started (capacity=4096)
+[  928.838804] sbpipe: loaded: major 510, minors 0..1
+[  928.845419] sbpipe: unloaded
+[  928.930439] sbpipe: init started (capacity=0)
+[  928.930450] sbpipe: capacity must be in [64, 1048576]
+[  928.985856] sbpipe: init started (capacity=63)
+[  928.985867] sbpipe: capacity must be in [64, 1048576]
+[  929.034456] audit: type=1400 audit(1797734688.699:444): apparmor="DENIED" operation="sendmsg" class="file" namespace="root//lxd-juju-1fb92c-0_<var-snap-lxd-common-lxd>" profile="rsyslogd" name="/run/systemd/journal/dev-log" pid=3780 comm="systemd-journal" requested_mask="r" denied_mask="r" fsuid=1000000 ouid=1000000
+[  929.046512] sbpipe: init started (capacity=2000000)
+[  929.046519] sbpipe: capacity must be in [64, 1048576]
+[  929.070313] audit: type=1400 audit(1797734688.734:445): apparmor="DENIED" operation="sendmsg" class="file" namespace="root//lxd-juju-1fb92c-0_<var-snap-lxd-common-lxd>" profile="rsyslogd" name="/run/systemd/journal/dev-log" pid=3780 comm="systemd-journal" requested_mask="r" denied_mask="r" fsuid=1000000 ouid=1000000
+[  929.070847] audit: type=1400 audit(1797734688.735:446): apparmor="DENIED" operation="sendmsg" class="file" namespace="root//lxd-juju-1fb92c-0_<var-snap-lxd-common-lxd>" profile="rsyslogd" name="/run/systemd/journal/dev-log" pid=3780 comm="systemd-journal" requested_mask="r" denied_mask="r" fsuid=1000000 ouid=1000000

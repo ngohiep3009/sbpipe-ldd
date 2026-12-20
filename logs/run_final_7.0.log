@@ -1,0 +1,205 @@
+##### sbpipe test run 20261220_094331
+kernel : 7.0.0-44-generic
+cpus   : 12
+module : ./sbpipe.ko  (7.0.0-44-generic SMP preempt mod_unload modversions )
+stress : 60s
+
+=== TC01 ===
+[TC01] 2 thiet bi, major dong, class/sysfs
+    sbpipe0=510:0 sbpipe1=510:1
+[TC01] PASS
+>>> TC01: PASS 
+
+=== TC02 ===
+[TC02] lseek/pread/pwrite -> ESPIPE (stream)
+[TC02] PASS
+>>> TC02: PASS 
+
+=== TC03 ===
+[TC03] read co du lieu: <=count, cu nhat truoc, xoa khoi buffer
+[TC03] PASS
+>>> TC03: PASS 
+
+=== TC04 ===
+[TC04] read khi rong + con writer: ngu den khi co du lieu
+    read returned 1 after 300 ms
+[TC04] PASS
+>>> TC04: PASS 
+
+=== TC05 ===
+[TC05] read khi rong + het writer: tra 0 (EOF)
+    (c) read returned 0 after 300 ms
+[TC05] PASS
+>>> TC05: PASS 
+
+=== TC06 ===
+[TC06] write >64 byte con cho: luu toi da, tra so byte da luu
+[TC06] PASS
+>>> TC06: PASS 
+
+=== TC07 ===
+[TC07] write khi day: ngu den khi reader giai phong cho
+    (a) write(10) returned 10 after 300 ms
+    (b) write(100) returned 10 after 300 ms
+[TC07] PASS
+>>> TC07: PASS 
+
+=== TC08 ===
+[TC08] write <=64 byte: tat ca hoac khong gi (1 luong)
+    (b) write(64) returned 64 after 500 ms
+[TC08] PASS
+>>> TC08: PASS 
+
+=== TC09 ===
+[TC09] write <=64 byte khong xen ke (4 writer x 1 reader)
+    writer 0: 2934208 records, reader saw 2934208
+    writer 1: 2950272 records, reader saw 2950272
+    writer 2: 2982144 records, reader saw 2982144
+    writer 3: 2950656 records, reader saw 2950656
+    violations=0 bytes written=389937058 read=389937058
+[TC09] PASS
+>>> TC09: PASS 
+
+=== TC10 ===
+[TC10] O_NONBLOCK read -> -EAGAIN
+[TC10] PASS
+>>> TC10: PASS 
+
+=== TC11 ===
+[TC11] O_NONBLOCK write -> -EAGAIN
+[TC11] PASS
+>>> TC11: PASS 
+
+=== TC12 ===
+[TC12] signal khi read dang ngu
+    read returned -1 errno=4 (Interrupted system call) after 301 ms
+[TC12] PASS
+>>> TC12: PASS 
+
+=== TC13 ===
+[TC13] signal khi write dang ngu
+    write returned -1 errno=4 after 300 ms
+[TC13] PASS
+>>> TC13: PASS 
+
+=== TC14 ===
+[TC14] read voi con tro user sai -> -EFAULT
+[TC14] PASS
+>>> TC14: PASS 
+
+=== TC15 ===
+[TC15] write voi con tro user sai -> -EFAULT
+[TC15] PASS
+>>> TC15: PASS 
+
+=== TC16 ===
+[TC16] poll: POLLIN/POLLOUT/POLLHUP dung trang thai
+[TC16] PASS
+>>> TC16: PASS 
+
+=== TC17 ===
+[TC17] poll dang cho duoc danh thuc
+    (a) poll returned 0x1 after 300 ms
+    (b) poll returned 0x4 after 301 ms
+    (c) poll returned 0x10 after 300 ms
+[TC17] PASS
+>>> TC17: PASS 
+
+=== TC18 ===
+[TC18] hai thiet bi doc lap
+[TC18] PASS
+>>> TC18: PASS 
+
+=== TC19 ===
+[TC19] ring buffer wrap-around, doi chieu mo hinh
+    wrote and verified 3636665 bytes through a 4096-byte ring
+[TC19] PASS
+>>> TC19: PASS 
+
+=== TC21 ===
+[TC21] dung luong dung bang tham so capacity
+    capacity=4096
+[TC21] PASS
+>>> TC21: PASS 
+
+=== TC21@capacity=1000 ===
+[TC21] dung luong dung bang tham so capacity
+    capacity=1000
+[TC21] PASS
+>>> TC21@capacity=1000: PASS 
+
+=== TC21@capacity=64 ===
+[TC21] dung luong dung bang tham so capacity
+    capacity=64
+[TC21] PASS
+>>> TC21@capacity=64: PASS 
+
+=== TC19@capacity=1000 ===
+[TC19] ring buffer wrap-around, doi chieu mo hinh
+    wrote and verified 3172265 bytes through a 1000-byte ring
+[TC19] PASS
+>>> TC19@capacity=1000: PASS 
+
+=== TC20 ===
+[TC20] STRESS 4 writer + 4 reader (tu kiem chung)
+    stress: 4 writers + 4 readers, 60 s, record=48 bytes
+      t= 10s records written so far: 11622890, read bytes: 557898912
+      t= 20s records written so far: 27497040, read bytes: 1319858064
+      t= 30s records written so far: 42177034, read bytes: 2024497920
+      t= 40s records written so far: 56810409, read bytes: 2726899824
+      t= 50s records written so far: 70675230, read bytes: 3392411232
+      t= 60s records written so far: 85966080, read bytes: 4126371840
+    writer 0 sent 21248256 records
+    writer 1 sent 21353472 records
+    writer 2 sent 21733632 records
+    writer 3 sent 21630720 records
+    total records=85966080 missing=0 duplicate=0 corrupted=0 phantom=0
+    bytes written=4126371840 read=4126371840 unaligned_reads=0 write_errors=0 read_errors=0
+[TC20] PASS
+>>> TC20: PASS 
+
+=== TM01 ===
+rmmod rc=1, msg='rmmod: ERROR: Module sbpipe is in use', refcnt=2
+>>> TM01: PASS 
+
+=== TM02 ===
+>>> TM02: PASS 
+
+=== TM03 ===
+capacity=0 bị từ chối đúng, không còn gì sót
+capacity=63 bị từ chối đúng, không còn gì sót
+capacity=2000000 bị từ chối đúng, không còn gì sót
+>>> TM03: PASS 
+
+
+TỔNG KẾT (./sbpipe.ko, kernel 7.0.0-44-generic, 12 CPU)
+TC01       PASS  
+TC02       PASS  
+TC03       PASS  
+TC04       PASS  
+TC05       PASS  
+TC06       PASS  
+TC07       PASS  
+TC08       PASS  
+TC09       PASS  
+TC10       PASS  
+TC11       PASS  
+TC12       PASS  
+TC13       PASS  
+TC14       PASS  
+TC15       PASS  
+TC16       PASS  
+TC17       PASS  
+TC18       PASS  
+TC19       PASS  
+TC21       PASS  
+TC21@capacity=1000 PASS  
+TC21@capacity=64 PASS  
+TC19@capacity=1000 PASS  
+TC20       PASS  
+TM01       PASS  
+TM02       PASS  
+TM03       PASS  
+TM04       PASS  dmesg toàn bộ sạch
+PASS=28 FAIL=0
+log: logs/run_20261220_094331.log   dmesg: logs/dmesg_20261220_094331.log
